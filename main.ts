@@ -1,10 +1,10 @@
 import { mkdir, writeFile } from "node:fs/promises";
 
 const pitch = [
-  "Name: Borrowed Weather",
-  "Hook: You are a tiny weather broker who wins a neighborhood's trust by trading tomorrow's rain for today's impossible errands.",
-  "Core loop: In 30 seconds, read three quirky requests, spend one forecast token to alter a street's weather, then sprint a parcel through the resulting puddles, wind or sun before the clock snaps shut.",
-  "Why replay: Each run shuffles neighborhoods, request personalities and weather side effects; remembered favors unlock new trades, while your last route becomes a rival ghost you can outsmart."
+  "Name: Museum of Almosts",
+  "Hook: You rescue abandoned inventions by staging one impossible demonstration before their inventor forgets them.",
+  "Core loop: In the first 30 seconds, draw three broken prototypes, combine one with a nearby exhibit, then improvise a demo while visitors' reactions reveal which rule you accidentally changed.",
+  "Why replay: Prototype quirks, visitor agendas and exhibit layouts remix each run; successful demos permanently alter the museum map, while failed inventions leave clues for a smarter next tour."
 ].join("\n");
 
 await mkdir("/output", { recursive: true });
